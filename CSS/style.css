@@ -1,0 +1,8 @@
+.image-block {
+    display: block;
+}
+
+#images {
+    width: 700px;
+    height: 200px;   
+}
